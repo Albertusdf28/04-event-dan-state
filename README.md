@@ -46,3 +46,27 @@ Selama pengerjaan tugas ini, terdapat beberapa kendala yang ditemui, antara lain
   
   **Solusi:**
   - deklarasikan type props-nya, contoh: "Tombol_2({ isiPesan, namaTombol }: { isiPesan: string; namaTombol: string })"
+  
+---
+
+# Praktikum 3
+## Hasil Tampilan
+Berikut adalah hasil deploy aplikasi Next.js:
+
+![Hasil Deploy](./ss-soal-3.png)
+
+---
+
+## Apa yang Saya Pelajari
+Pada tugas ini saya mempelajari:
+- Propagation dapat terjadi jika ada beberapa event handler diparent element maupun child element
+
+## Error yang Ditemui dan Solusinya
+Selama pengerjaan tugas ini, terdapat beberapa kendala yang ditemui, antara lain:
+
+  ### 1. Propagation, terjadi alert 2 kali saat klik tombol
+  **Penyebab:**
+  - ada event handle pada element parent dan chile
+  
+  **Solusi:**
+  - stop propagation pada button components
