@@ -1,23 +1,14 @@
 "use client";
-import Tombol_1 from "@/src/components/button";
+import Tombol_1, {Tombol_2} from "@/src/components/button";
 
 export default function Home(){
-    // Menambahkan fungsi untuk menangani klik tombol
-    function handleClick(){
-        alert("Tombol telah ditekan!!");
-    }
-    function handleMouseOver(){
-        alert("Eits, mau mencet tombol ya?");
-    }
     return(
         <>
-            <div 
-                className="container mx-auto"
-                onClick={handleClick}
-                onMouseOver={handleMouseOver}
-            >
+            <div className="container mx-auto">
                 <h2>Kuis Kota</h2>
                 <Tombol_1 />
+                <hr></hr>
+                <Tombol_2 isiPesan="Ini Pesanku" namaTombol="Pesan" />
             </div>
         </>
     );
