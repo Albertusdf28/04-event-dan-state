@@ -10,8 +10,8 @@ Berikut adalah hasil deploy aplikasi Next.js:
 
 ## Apa yang Saya Pelajari
 Pada tugas ini saya mempelajari:
-    - Membuat sebuah Event Handler pada sebuah tombol
-    - Pemanggian method handler tanpa (), contoh benar {handleClick} contoh salah {handleClick()}
+- Membuat sebuah Event Handler pada sebuah tombol
+- Pemanggian method handler tanpa (), contoh benar {handleClick} contoh salah {handleClick()}
 
 ## Error yang Ditemui dan Solusinya
 Selama pengerjaan tugas ini, terdapat beberapa kendala yang ditemui, antara lain:
